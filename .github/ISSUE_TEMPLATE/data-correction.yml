@@ -1,0 +1,49 @@
+name: Đề xuất sửa hoặc góp ý dữ liệu / Data correction or feedback
+description: Báo lỗi hoặc đề xuất chỉnh sửa cho từ vựng, câu mẫu, thành ngữ, ảnh hoặc âm thanh
+title: "[Data] "
+labels: ["data-correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cảm ơn bạn đã góp ý dữ liệu cho MatrixHanzi. Vui lòng xem trước [CONTRIBUTING.md](../../blob/main/CONTRIBUTING.md).
+        Thank you for contributing feedback. Please check [CONTRIBUTING.md](../../blob/main/CONTRIBUTING.md) first.
+
+  - type: input
+    id: target
+    attributes:
+      label: Phiên bản, bộ, ngôn ngữ, ID và dòng / Version, set, locale, ID and line
+      placeholder: "Ví dụ / e.g.: v2026.12.13, hsk1, vi, hsk1_000012, line 12"
+    validations:
+      required: true
+
+  - type: input
+    id: field_or_media
+    attributes:
+      label: Trường hoặc đường dẫn ảnh/âm / Field or image/audio path
+      placeholder: "Ví dụ / e.g.: pinyin, meaning, webp/hsk_visual_anh/hsk1_000012.webp"
+    validations:
+      required: true
+
+  - type: textarea
+    id: change_details
+    attributes:
+      label: Hiện tại, đề xuất, lý do và nguồn đối chiếu / Current value, proposed change, reason and reference
+      description: |
+        - Văn bản: nêu giá trị hiện tại, đề xuất sửa, lý do và nguồn đối chiếu.
+        - Ảnh: mô tả chi tiết chỗ sai.
+        - Âm thanh: nêu chữ Hán, pinyin, cách đọc dự kiến và mốc thời gian nếu có.
+      placeholder: |
+        Hiện tại / Current:
+        Đề xuất / Proposed:
+        Lý do & nguồn đối chiếu / Reason & reference:
+    validations:
+      required: true
+
+  - type: textarea
+    id: rights
+    attributes:
+      label: Tác giả, quyền sử dụng, cách ghi công, có dùng AI không / Author, rights, credit and AI use
+      placeholder: "Nội dung tự viết (CC BY 4.0) hoặc dẫn nguồn hợp lệ; có dùng AI hay không..."
+    validations:
+      required: true

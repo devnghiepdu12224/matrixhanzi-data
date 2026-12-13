@@ -7,7 +7,7 @@ from zipfile import ZipFile
 from media import check_media, digest, notice_path, plan, put, version_dir
 from records import ROOT, collect, jsonl, raw_path, read_source, require, sha, sources
 
-DOCS = ('README.md', 'README.en.md', 'LICENSE.md', 'CREDIT.md', 'NOTICE.md', 'CONTRIBUTING.md')
+DOCS = ('README.md', 'README.en.md', 'LICENSE.md', 'CREDIT.md', 'NOTICE.md', 'CONTRIBUTING.md', 'CHANGELOG.md', 'SECURITY.md')
 
 
 def pretty(value):
@@ -53,9 +53,8 @@ def finish(version, previous):
                     depends[source].add(name)
         archives[name] = {'files':len(paths), **describe_file(zip_path)}
     files['media.jsonl'] = jsonl(assets)
-    catalog = {'version':version, 'schema_version':1, 'previous':previous, 'status':'private-review',
-               'rights':{'notice':'LICENSE.md','credit':'CREDIT.md','owned_material':'CC-BY-4.0',
-                         'third_party':'not-cleared-for-redistribution'},
+    catalog = {'version':version, 'schema_version':1, 'previous':previous, 'status':'public',
+               'rights':{'notice':'LICENSE.md','credit':'CREDIT.md','data':'CC-BY-4.0','tools':'MIT'},
                'totals':totals, 'media_by_batch':dict(Counter(batches.values())),
                'media_index':{'path':'media.jsonl', **describe(files['media.jsonl'])},
                'media_archives':archives, 'sets':[]}

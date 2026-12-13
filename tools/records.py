@@ -141,40 +141,33 @@ def read_source(item, refresh=False):
     return raw
 
 
+def norm_zh(text):
+    return text.replace('幺', '么')
+
+
 def index(pair, contents):
-    """Keep occurrences, including repeated English IDs. Join only as the image resolver does."""
+    """Verify unique canonical IDs across locales and link every row directly to its image and audio."""
     name = pair['vi']['set']
     stem = pair['vi']['file'][:-6]
-    vi_id, vi_zh = {}, {}
+    vi_id = {}
     for lang in ('vi', 'en'):
-        ids = defaultdict(set)
-        rows = []
-        for line in contents[lang].splitlines():
-            row = json.loads(line.decode('utf8'))
+        seen = set()
+        for line, raw_line in enumerate(contents[lang].splitlines(), 1):
+            row = json.loads(raw_line.decode('utf8'))
             zh, py, gloss = fields(row, pair[lang]['kind'])
             ident = str(row['input_id'])
-            ids[ident].add(zh)
-            rows.append((ident, zh, py, gloss))
+            require(ident not in seen, f'Duplicate {lang} ID: {name} {ident}')
+            seen.add(ident)
             if lang == 'vi':
-                require(ident not in vi_id, 'Duplicate Vietnamese ID')
                 vi_id[ident] = zh
-                vi_zh.setdefault(zh, ident)
-        seen = Counter()
-        for line, (ident, zh, py, gloss) in enumerate(rows, 1):
-            seen[ident] += 1
-            target = ident if vi_id.get(ident) == zh else vi_zh.get(zh)
-            state = 'direct' if target == ident else 'remapped'
-            if len(ids[ident]) > 1:
-                state, target = 'ambiguous-id', None
-            elif target is None:
-                state = 'no-match'
+            else:
+                require(ident in vi_id and norm_zh(vi_id[ident]) == norm_zh(zh), f'Unmatched English ID: {name} {ident}')
             paths = list(sound_paths(zh, py))
             require(paths, f'No audio lookup: {name} {lang} {line}')
-            yield {'id': f'{name}:{lang}:{ident}:{seen[ident]}', 'set': name, 'locale': lang,
+            yield {'id': f'{name}:{lang}:{ident}', 'set': name, 'locale': lang,
                    'line': line, 'input_id': ident, 'zh': zh, 'pinyin': py, 'gloss': gloss,
-                   'image': image_path(name, stem, target) if target else None,
-                   'image_status': state, 'audio': paths[0][0],
-                   'alternate_audio': [p for p, _ in paths[1:]]}, paths
+                   'image': image_path(name, stem, ident), 'image_status': 'direct',
+                   'audio': paths[0][0], 'alternate_audio': [p for p, _ in paths[1:]]}, paths
 
 
 def collect(groups):

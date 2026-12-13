@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: MatrixHanzi Website
+    url: https://www.matrixhanzi.online/
+    about: Trang chủ của dự án MatrixHanzi / Official MatrixHanzi project website
+  - name: Security & Rights Contact (Email)
+    url: mailto:matrixhanzi@gmail.com
+    about: Báo cáo sự cố bảo mật hoặc khiếu nại bản quyền riêng tư / Private security or rights reports

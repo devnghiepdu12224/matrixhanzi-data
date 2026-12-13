@@ -1,8 +1,12 @@
-# Đề nghị sửa / Suggest a correction
+# Hướng dẫn sửa và góp ý dữ liệu qua Git / Git contribution and correction guide
 
 ## Tiếng Việt
 
-Nếu bạn có quyền truy cập, hãy mở một issue riêng trong kho hoặc gửi đề nghị cho dự án qua kênh riêng đã thống nhất. Không cần biết Git. Nếu bạn không có quyền truy cập, có thể gửi thông tin về lỗi qua kênh liên hệ của MatrixHanzi. Không đăng bản sao dữ liệu riêng tư lên diễn đàn công cộng.
+Mọi đề xuất sửa, góp ý dữ liệu và chỉnh sửa trực tiếp đều thực hiện qua kho GitHub này (Issue hoặc Pull Request). Với vấn đề nhạy cảm hoặc khiếu nại bản quyền/quyền riêng tư cần trao đổi trực tiếp, xem [SECURITY.md](SECURITY.md).
+
+### 1. Đề xuất sửa hoặc góp ý qua GitHub Issue
+
+Khi phát hiện lỗi nhưng chưa sửa trực tiếp, hãy mở một Issue trong kho (chọn mẫu **Đề xuất sửa / góp ý dữ liệu**) hoặc điền đầy đủ thông tin theo mẫu sau:
 
 ```text
 Phiên bản, bộ, ngôn ngữ, ID và dòng:
@@ -11,15 +15,42 @@ Hiện tại, đề xuất, lý do và nguồn đối chiếu:
 Tác giả, quyền sử dụng, cách ghi công, có dùng AI không:
 ```
 
-Với ảnh, mô tả chi tiết sai. Với âm, nêu chữ, pinyin, cách đọc dự kiến và mốc thời gian nếu có. Đừng gửi giọng người khác khi chưa được đồng ý. Với khiếu nại quyền, gửi riêng mã mục và căn cứ. Dự án sẽ tạm tách mục có tranh chấp khỏi bản phân phối tiếp theo trong khi xác minh.
+* **Văn bản (chữ Hán, pinyin, nghĩa, ví dụ, điển tích):** nêu giá trị hiện tại, nội dung đề xuất sửa, lý do và nguồn đối chiếu.
+* **Ảnh:** nêu đường dẫn ảnh và mô tả chi tiết chỗ sai.
+* **Âm thanh:** nêu chữ Hán, pinyin, cách đọc dự kiến, đường dẫn tệp âm và mốc thời gian nếu có. Không gửi giọng người khác khi chưa được đồng ý.
+* **Khiếu nại quyền:** mở Issue (hoặc gửi email theo [SECURITY.md](SECURITY.md)) nêu rõ mã mục và căn cứ. Dự án sẽ tạm tách mục có tranh chấp khỏi bản phân phối tiếp theo trong khi xác minh.
 
-Nếu được phép gửi pull request, sửa đúng dòng trong `raw/vi` hoặc `raw/en` trên nhánh riêng. Giữ ID, thứ tự, UTF-8 và một đối tượng JSON mỗi dòng. Không đổi đồng loạt ID để khớp hai ngôn ngữ. Chạy `python tools/records.py --refresh-lock`, xem lại `git diff` và gửi kèm phần đổi của `sources.tsv`. Không sửa ZIP, bảng tra sinh tự động hay bản kê của bản cũ. Nếu đổi chữ hoặc pinyin, nêu cả ảnh và các cách đọc cần kiểm tra lại.
+### 2. Sửa dữ liệu trực tiếp bằng Git và Pull Request
 
-Chỉ gửi nội dung tự viết hoặc có quyền đóng góp. Với phần tự viết, hãy xác nhận bạn đồng ý cấp theo CC BY 4.0 mà vẫn giữ quyền tác giả. Nêu riêng các điều kiện của nguồn khác. Không tải dữ liệu riêng lên dịch vụ AI, không gửi khóa truy cập hoặc thông tin cá nhân. Dự án đối chiếu nguồn, kiểm cả hai bản và chạy lại kiểm tra liên kết trước khi chấp nhận. Nếu chưa đồng ý với quyết định, có thể đề nghị xem xét lại và nêu rõ lý do.
+1. Tạo một nhánh riêng từ `main` (ví dụ `git checkout -b fix/<ten-nhanh>`), không commit trực tiếp lên `main`.
+2. Sửa đúng dòng cần chỉnh trong `raw/vi/*.jsonl` hoặc `raw/en/*.jsonl`. Giữ nguyên `input_id`, thứ tự dòng, mã hóa UTF-8 (LF, không BOM) và định dạng một đối tượng JSON mỗi dòng. Không đổi đồng loạt ID để ép khớp hai ngôn ngữ.
+3. Chạy lệnh cập nhật khóa kiểm tra và xem lại thay đổi:
+
+```sh
+python tools/records.py --refresh-lock
+git diff
+```
+
+4. Commit cả phần sửa trong `raw/` và tệp `sources.tsv` tương ứng rồi mở Pull Request kèm mô tả theo mẫu ở mục 1. Nếu có đổi chữ Hán hoặc pinyin, nêu rõ các ảnh và cách đọc cần kiểm tra lại.
+5. Không sửa trực tiếp các tệp ZIP, bảng tra sinh tự động hoặc hồ sơ bản phát hành cũ trong `releases/`.
+
+### 3. Quyền đóng góp và rà soát
+
+Chỉ gửi nội dung tự viết hoặc có quyền đóng góp hợp pháp. Với phần đóng góp của mình:
+* **Nội dung dữ liệu:** xác nhận trong Issue hoặc Pull Request rằng bạn đồng ý cấp phép theo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) mà vẫn giữ quyền tác giả; nêu riêng các điều kiện nếu có nguồn khác.
+* **Mã công cụ (`tools/`):** xác nhận đóng góp tuân theo [Giấy phép MIT](tools/LICENSE).
+
+Không đưa khóa truy cập, mật khẩu hoặc thông tin cá nhân vào Git. Dự án sẽ đối chiếu nguồn, kiểm tra cả hai bản Việt – Anh và chạy lại bước kiểm tra liên kết (`python tools/records.py`) trước khi gộp Pull Request. Nếu chưa đồng ý với kết luận, có thể trao đổi tiếp ngay trong Issue hoặc Pull Request và nêu rõ lý do.
+
+---
 
 ## English
 
-Open a private issue if you have access, or contact the project privately. You do not need Git. Without repository access, use the MatrixHanzi contact channel. Do not post copies of private material in public.
+All data corrections, feedback and direct edits are handled through this GitHub repository via Issues or Pull Requests. For sensitive issues or copyright/privacy claims that require direct contact, see [SECURITY.md](SECURITY.md).
+
+### 1. Suggest a correction or send feedback via GitHub Issue
+
+If you spot an error without submitting a code change, open an Issue in this repository (using the **Data correction / feedback** template) with the details below:
 
 ```text
 Version, set, locale, ID and line:
@@ -28,8 +59,29 @@ Current value, proposed change, reason and reference:
 Author, rights, preferred credit and any AI use:
 ```
 
-For images, describe the mismatch. For audio, include the Chinese text, pinyin, expected reading and timestamp if relevant. Never send another person's voice without consent. Send rights claims privately with entry IDs and supporting information. The project will withhold disputed entries from further distribution during review.
+* **Text (Chinese text, pinyin, gloss, examples, allusions):** state the current value, proposed change, reason and reference.
+* **Images:** include the image path and describe the mismatch in detail.
+* **Audio:** include the Chinese text, pinyin, expected reading, audio path and timestamp if relevant. Never send another person's voice without consent.
+* **Rights claims:** open an Issue (or email via [SECURITY.md](SECURITY.md)) with entry IDs and supporting information. The project will withhold disputed entries from further distribution during review.
 
-For authorized pull requests, edit the source row in `raw/vi` or `raw/en` on a separate branch. Keep IDs, order, UTF-8 and one JSON object per line. Do not renumber the languages to align them. Run `python tools/records.py --refresh-lock`, review `git diff` and include the `sources.tsv` update. Do not edit generated indexes, archives or earlier release records. Flag image and pronunciation checks if text or pinyin changed.
+### 2. Edit directly with Git and submit a Pull Request
 
-Submit work you created or have permission to contribute. Confirm CC BY 4.0 for your own contributions. You keep authorship. Identify third party terms separately. Do not send private files to AI services or include credentials or personal information. The project checks sources, both editions and media links before merging. Ask for a review with clear reasons if you disagree with a decision.
+1. Create a separate branch from `main` (for example `git checkout -b fix/<branch-name>`). Do not commit directly to `main`.
+2. Edit only the target row in `raw/vi/*.jsonl` or `raw/en/*.jsonl`. Keep `input_id`, row order, UTF-8 encoding (LF, no BOM) and one JSON object per line. Do not renumber IDs across languages to align them.
+3. Refresh the lockfile and inspect your diff:
+
+```sh
+python tools/records.py --refresh-lock
+git diff
+```
+
+4. Commit both the `raw/` edit and the updated `sources.tsv`, then open a Pull Request with the details from Section 1. Flag image and pronunciation checks if Chinese text or pinyin changed.
+5. Do not edit ZIP archives, generated indexes or earlier release records under `releases/`.
+
+### 3. Contribution rights and review
+
+Submit only work you created or have legal permission to contribute. For your contributions:
+* **Data content:** confirm in the Issue or Pull Request that you license your own work under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) while keeping authorship; identify any third-party terms separately.
+* **Tooling code (`tools/`):** confirm your changes are contributed under the [MIT License](tools/LICENSE).
+
+Never commit credentials, passwords or personal information to Git. The project checks sources, both Vietnamese and English editions, and runs `python tools/records.py` before merging a Pull Request. If you disagree with a decision, follow up directly in the Issue or Pull Request with clear reasons.
