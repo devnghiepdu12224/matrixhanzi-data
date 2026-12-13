@@ -1,0 +1,1184 @@
+{
+  "version": "v2026.12.13",
+  "schema_version": 1,
+  "previous": null,
+  "status": "private-review",
+  "rights": {
+    "notice": "LICENSE.md",
+    "credit": "CREDIT.md",
+    "owned_material": "CC-BY-4.0",
+    "third_party": "not-cleared-for-redistribution"
+  },
+  "totals": {
+    "vi": 50808,
+    "direct": 98140,
+    "missing_gloss": 1,
+    "audio_references": 101678,
+    "en": 50802,
+    "remapped": 3178,
+    "ambiguous-id": 288,
+    "no-match": 4,
+    "main_mp3": 47064,
+    "webp": 50808,
+    "all_mp3": 47072
+  },
+  "media_by_batch": {
+    "ekho": 870,
+    "webp": 50808,
+    "piper": 46196,
+    "piper-exception": 6
+  },
+  "media_index": {
+    "path": "media.jsonl",
+    "bytes": 21437622,
+    "sha256": "d935c2d40a38010eaff0c4407df60d345791fa0d2d03ba0e6ea064ece3483a49"
+  },
+  "media_archives": {
+    "audio-shared.zip": {
+      "files": 2466,
+      "bytes": 13545279,
+      "sha256": "84cef66bf33b3770564f7b6d1f8222c757e738ac5ed79dc60ca1a6d2e2126e34"
+    },
+    "media-hsk1.zip": {
+      "files": 708,
+      "bytes": 7701679,
+      "sha256": "05c0bead20106ce2f295acbd7443911ef7fce65ad78cf571491967aab1c61a09"
+    },
+    "media-hsk2.zip": {
+      "files": 1057,
+      "bytes": 11750027,
+      "sha256": "e73f0cd9a768a473444ad015c6995aedef905c8b3fe257f174b29ca2ed248900"
+    },
+    "media-hsk3.zip": {
+      "files": 1339,
+      "bytes": 16550713,
+      "sha256": "bfdd334d1b4d25b931a1d4f3325413348ae9236c79dc971ec1a41bd9ec9d5d66"
+    },
+    "media-hsk4.zip": {
+      "files": 1203,
+      "bytes": 14615409,
+      "sha256": "070f2bd34349d94f7b8894bb081d7930185e9b18e7fd5499f2494df7a4d7d7a0"
+    },
+    "media-hsk5.zip": {
+      "files": 1413,
+      "bytes": 16664595,
+      "sha256": "67080815c658409ebbc7153a70f4d99b4c60d0150f8bfcb09ec3d36a3cf4bb1f"
+    },
+    "media-hsk6.zip": {
+      "files": 2622,
+      "bytes": 29593049,
+      "sha256": "4d5ce75fdc58d099e1f76ee0ea12e8880d260039c163a0da39f26940e4402d09"
+    },
+    "media-idioms.zip": {
+      "files": 5983,
+      "bytes": 73414573,
+      "sha256": "2a7ee73e9cbcd6255e7e48e72db23886241a4b90a616cb2972cbcc5c667836b1"
+    },
+    "media-sentence-sc-hsk1.zip": {
+      "files": 578,
+      "bytes": 8122741,
+      "sha256": "a765c6ebbb9e5b917dd5eca6bc7c3a78f2e6cae19dae28913577f8132de6329e"
+    },
+    "media-sentence-sc-hsk2.zip": {
+      "files": 5246,
+      "bytes": 77899489,
+      "sha256": "1f0227195cfc6ec5868e83444ab63c3b8ba025887324ae1450744cc2c84ed99d"
+    },
+    "media-sentence-sc-hsk3.zip": {
+      "files": 8957,
+      "bytes": 139795765,
+      "sha256": "8b9af47283a9d9f0b7dda872ec7a5f7fc85064d6d03d5e0a3263d04ef1696b3c"
+    },
+    "media-sentence-sc-hsk4.zip": {
+      "files": 13905,
+      "bytes": 231271033,
+      "sha256": "201a9163b45c36721ff381b12e523354d3f1e35e5ca676cf72875233a051182f"
+    },
+    "media-sentence-sc-hsk5.zip": {
+      "files": 6849,
+      "bytes": 119853461,
+      "sha256": "26b5c47e01f735214618b35f3bf06263b056773aec0defd159f9bbdae034f15a"
+    },
+    "media-sentence-sc-hsk6.zip": {
+      "files": 348,
+      "bytes": 6315455,
+      "sha256": "ef341116a3fa253148136c69fa9278f6df4931f4d5ff0770ef679c6225a51aa2"
+    },
+    "media-sentence-tc-tocfl1.zip": {
+      "files": 264,
+      "bytes": 3407263,
+      "sha256": "792df941a24960ff336da41c1e38c5a04c164a0ee9190f1a037d29a5f0ab9a03"
+    },
+    "media-sentence-tc-tocfl2.zip": {
+      "files": 5234,
+      "bytes": 71026055,
+      "sha256": "76e1a19974c83a925b96a32acf0d9dcc6e7428225210991c3cace0cca86aef65"
+    },
+    "media-sentence-tc-tocfl3.zip": {
+      "files": 9749,
+      "bytes": 139370351,
+      "sha256": "ee2bfebd8ee919b75e0676912aa0c5fb827deac8f5737e7abb33195a6d6e39ba"
+    },
+    "media-sentence-tc-tocfl4.zip": {
+      "files": 7448,
+      "bytes": 114764209,
+      "sha256": "ad4a372ec0b2f608df25f5552dc9b0c2ef4400f60dabcac0866ff3fbe7e08258"
+    },
+    "media-sentence-tc-tocfl5.zip": {
+      "files": 3850,
+      "bytes": 64381317,
+      "sha256": "049f4fbf09185cac3f99339d14dc7d15aabba6ddffa9ea1478a8609e2d0d80f6"
+    },
+    "media-sentence-tc-tocfl6.zip": {
+      "files": 576,
+      "bytes": 10652983,
+      "sha256": "b7b3b6b261abf51c26acce102dca343f2c3ac4ea5b147fbf2c70da4ca638c6cb"
+    },
+    "media-sentence-tc-tocfl7.zip": {
+      "files": 10,
+      "bytes": 205643,
+      "sha256": "c50149f8bc53948ea0ef0f65a8b9e5c0f821480880e1c45565f3559df69512c7"
+    },
+    "media-tocfl1.zip": {
+      "files": 225,
+      "bytes": 2279025,
+      "sha256": "37efa23c65914f17d644754292b1354127d5d0bbfad2ecb15443f4fea4240af8"
+    },
+    "media-tocfl1s.zip": {
+      "files": 271,
+      "bytes": 2766979,
+      "sha256": "b1c5cddaacd4806c07505a9eed42b7573514fee5ae3abf0181bd905232812f38"
+    },
+    "media-tocfl2.zip": {
+      "files": 270,
+      "bytes": 2785375,
+      "sha256": "4764ce7ba6ce1c7c1cece940833a1469d3016939690c97c4ab86be92883494f2"
+    },
+    "media-tocfl2s.zip": {
+      "files": 310,
+      "bytes": 3008811,
+      "sha256": "f16e2e39ad13b8bea6e5db6d506f61709d17f07524bf2e065c3e57cbf7655027"
+    },
+    "media-tocfl3.zip": {
+      "files": 342,
+      "bytes": 3541885,
+      "sha256": "8ec8e67fbd08c298461e022092759e5d0b0b9f3f420c85c492b390a05a698688"
+    },
+    "media-tocfl3s.zip": {
+      "files": 346,
+      "bytes": 3654351,
+      "sha256": "4954ae2bdc057181412e8fea6e979dd9e7be228b06257541e2e94ab2d5697f77"
+    },
+    "media-tocfl4.zip": {
+      "files": 749,
+      "bytes": 7138667,
+      "sha256": "433f7918e9ab0f59ef044c631ef71100d9fb8711a1a26c657db00a2fa96042ee"
+    },
+    "media-tocfl4s.zip": {
+      "files": 1201,
+      "bytes": 11210027,
+      "sha256": "9d9a89a282e20e2d598bc32d7fa2fa7b97bb4ed3e7ea8561dc70c6ff5f0749d4"
+    },
+    "media-tocfl5.zip": {
+      "files": 4599,
+      "bytes": 42410609,
+      "sha256": "8d4b24402da78b57dcccae436b93d42f3d3d6fdec2cddd6c698de1e4297dbde8"
+    },
+    "media-tocfl6.zip": {
+      "files": 7819,
+      "bytes": 69342893,
+      "sha256": "4d99e637957a389f95cd7a88417e77815b04585c2f7ce940e7f6be731a9432b0"
+    },
+    "media-tocfl7.zip": {
+      "files": 1943,
+      "bytes": 18585449,
+      "sha256": "d099fdbb6a68a6eb4f54c59abcda58827d226dc2f4a0f93833be4de317486d46"
+    }
+  },
+  "sets": [
+    {
+      "id": "hsk1",
+      "kind": "vocabulary",
+      "script": "simplified",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/hsk1_497.jsonl",
+          "batch": "text-vi",
+          "rows": 497,
+          "bytes": 354718,
+          "sha256": "022986f07a08a19f8e99376e2fbe0ea0901b7f35863ca60e0d174073832ab513"
+        },
+        "en": {
+          "path": "raw/en/hsk1_497_en.jsonl",
+          "batch": "text-en",
+          "rows": 497,
+          "bytes": 314863,
+          "sha256": "b979d7e553df31c550b5a47de3afc52f3f0ccf3a9bb46eeb0d31f4e6b27e17fc"
+        }
+      },
+      "index": {
+        "path": "index/hsk1.jsonl",
+        "rows": 994,
+        "bytes": 336324,
+        "sha256": "46647622d023fa556b5d376ba97be8399b59358fa50faaa258abd93f07ca7d2c"
+      },
+      "requires": [
+        "text.zip",
+        "audio-shared.zip",
+        "media-hsk1.zip"
+      ]
+    },
+    {
+      "id": "hsk2",
+      "kind": "vocabulary",
+      "script": "simplified",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/hsk2_767.jsonl",
+          "batch": "text-vi",
+          "rows": 767,
+          "bytes": 529687,
+          "sha256": "850642bd22f83ff5b5297b89f7b2e6754e7e4dd455ba8ac7a8a9ae543b55da54"
+        },
+        "en": {
+          "path": "raw/en/hsk2_767_en.jsonl",
+          "batch": "text-en",
+          "rows": 767,
+          "bytes": 500220,
+          "sha256": "b3652d6a9a67f8d2040bd97dcf42d0660cb0b993a482a46beefe9e5e1648591b"
+        }
+      },
+      "index": {
+        "path": "index/hsk2.jsonl",
+        "rows": 1534,
+        "bytes": 526228,
+        "sha256": "1da3e4db01c863deb07744ce5a7aa8dbcbbd96e492a526f4c47600c5646002bb"
+      },
+      "requires": [
+        "text.zip",
+        "audio-shared.zip",
+        "media-hsk2.zip"
+      ]
+    },
+    {
+      "id": "hsk3",
+      "kind": "vocabulary",
+      "script": "simplified",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/hsk3_968.jsonl",
+          "batch": "text-vi",
+          "rows": 968,
+          "bytes": 711141,
+          "sha256": "02097e9589e872c494605da9c6727363b2fff63a986f1dbc3dc969c1f7c3dafc"
+        },
+        "en": {
+          "path": "raw/en/hsk3_968_en.jsonl",
+          "batch": "text-en",
+          "rows": 968,
+          "bytes": 663928,
+          "sha256": "d45d426fdb536f8d440459d4f5a7e1c97621f5acc28efd1dd9a5cb96cd76220b"
+        }
+      },
+      "index": {
+        "path": "index/hsk3.jsonl",
+        "rows": 1936,
+        "bytes": 671860,
+        "sha256": "32e04b267665e6cacbceb8e04ceb16528791d6fb734db3c1acf4d45101c5e6a9"
+      },
+      "requires": [
+        "text.zip",
+        "audio-shared.zip",
+        "media-hsk3.zip"
+      ]
+    },
+    {
+      "id": "hsk4",
+      "kind": "vocabulary",
+      "script": "simplified",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/hsk4_997.jsonl",
+          "batch": "text-vi",
+          "rows": 997,
+          "bytes": 731949,
+          "sha256": "0f4d92c32ecd694284e3fedbe3b6f79c8450700a8741e9e15a96f2598a1614b0"
+        },
+        "en": {
+          "path": "raw/en/hsk4_997_en.jsonl",
+          "batch": "text-en",
+          "rows": 997,
+          "bytes": 686865,
+          "sha256": "ad174cb8eb967d5d12538f35414b8ea925fe147683b7354b68f5bb91783be28c"
+        }
+      },
+      "index": {
+        "path": "index/hsk4.jsonl",
+        "rows": 1994,
+        "bytes": 684236,
+        "sha256": "206785c90d6ecf74ad26c28e229e27e4d52672e15a2a0782d048ee142fc07676"
+      },
+      "requires": [
+        "text.zip",
+        "audio-shared.zip",
+        "media-hsk4.zip"
+      ]
+    },
+    {
+      "id": "hsk5",
+      "kind": "vocabulary",
+      "script": "simplified",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/hsk5_1066.jsonl",
+          "batch": "text-vi",
+          "rows": 1066,
+          "bytes": 820875,
+          "sha256": "414c800c7f91a2796e9aaeda092bca403edc07c4c881ae83c67521a65dd4cddc"
+        },
+        "en": {
+          "path": "raw/en/hsk5_1066_en.jsonl",
+          "batch": "text-en",
+          "rows": 1066,
+          "bytes": 768286,
+          "sha256": "003a40cf77665dc5559550c7e675dfc06f22f1904c6875dd3c42d1f8aa423e82"
+        }
+      },
+      "index": {
+        "path": "index/hsk5.jsonl",
+        "rows": 2132,
+        "bytes": 733463,
+        "sha256": "d50b64bbeb81371660109d9988b14d7e67ede3602bb7d433cd16bd33a03b5f54"
+      },
+      "requires": [
+        "text.zip",
+        "audio-shared.zip",
+        "media-hsk5.zip"
+      ]
+    },
+    {
+      "id": "hsk6",
+      "kind": "vocabulary",
+      "script": "simplified",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/hsk6_1794.jsonl",
+          "batch": "text-vi",
+          "rows": 1794,
+          "bytes": 1400019,
+          "sha256": "21db73b92e55c8d4a3e4b657dcac1b2618fefb00a55267fc1b176529aacabd69"
+        },
+        "en": {
+          "path": "raw/en/hsk6_1794_en.jsonl",
+          "batch": "text-en",
+          "rows": 1792,
+          "bytes": 1305226,
+          "sha256": "2fa4ca0845efac9d948cb2de26b134b11222d663486e0a762ad7577e99ec5539"
+        }
+      },
+      "index": {
+        "path": "index/hsk6.jsonl",
+        "rows": 3586,
+        "bytes": 1241528,
+        "sha256": "44301c47a6c4f3997da447570f99b47494a07b3f0ef474ede273872d7402b883"
+      },
+      "requires": [
+        "text.zip",
+        "audio-shared.zip",
+        "media-hsk6.zip"
+      ]
+    },
+    {
+      "id": "tocfl1",
+      "kind": "vocabulary",
+      "script": "traditional",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/tocfl1_182.jsonl",
+          "batch": "text-vi",
+          "rows": 182,
+          "bytes": 124651,
+          "sha256": "9e9a0fe2cb898d1f9f5b8986c1636d6340397ba14be76244620c42a1440db3ef"
+        },
+        "en": {
+          "path": "raw/en/tocfl1_182_en.jsonl",
+          "batch": "text-en",
+          "rows": 182,
+          "bytes": 120255,
+          "sha256": "6323a6a00989cd59cc2cd410e503a91b6bc54d5ff835227db153ee8b93d11e0f"
+        }
+      },
+      "index": {
+        "path": "index/tocfl1.jsonl",
+        "rows": 364,
+        "bytes": 123121,
+        "sha256": "b1bb3b275958d771e22dd040f30bb76c611cd3151c45599f482d636cb8de76e6"
+      },
+      "requires": [
+        "text.zip",
+        "audio-shared.zip",
+        "media-tocfl1.zip"
+      ]
+    },
+    {
+      "id": "tocfl1s",
+      "kind": "vocabulary",
+      "script": "traditional",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/tocfl1_star_213.jsonl",
+          "batch": "text-vi",
+          "rows": 213,
+          "bytes": 140593,
+          "sha256": "fc86515844e13f9c264673452018eff23c1b123b220fb3e63d55ee205f818906"
+        },
+        "en": {
+          "path": "raw/en/tocfl1_star_213_en.jsonl",
+          "batch": "text-en",
+          "rows": 213,
+          "bytes": 136555,
+          "sha256": "d7fc44c1fd0b9118c31d2bf833612037e042f159c4f4d815825a793d6a168ce5"
+        }
+      },
+      "index": {
+        "path": "index/tocfl1s.jsonl",
+        "rows": 426,
+        "bytes": 149313,
+        "sha256": "cd806a08cbe4274f23db7000fe1286ee2b4a9cfe73dc069fae87d1ae83fa4ea7"
+      },
+      "requires": [
+        "text.zip",
+        "audio-shared.zip",
+        "media-tocfl1s.zip"
+      ]
+    },
+    {
+      "id": "tocfl2",
+      "kind": "vocabulary",
+      "script": "traditional",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/tocfl2_198.jsonl",
+          "batch": "text-vi",
+          "rows": 198,
+          "bytes": 135149,
+          "sha256": "49d1cdf39e72465423fdaabf0a68582da94b699edc7b846e939aec18b5d7f24a"
+        },
+        "en": {
+          "path": "raw/en/tocfl2_198_en.jsonl",
+          "batch": "text-en",
+          "rows": 198,
+          "bytes": 128351,
+          "sha256": "572f1f9566759d2814b5f6616761a712a716a724551def70319e513b931af34d"
+        }
+      },
+      "index": {
+        "path": "index/tocfl2.jsonl",
+        "rows": 396,
+        "bytes": 135905,
+        "sha256": "fb5ab3d218d718599f6f8b6f7f6346bf123774c59357db84477581a395e18d55"
+      },
+      "requires": [
+        "text.zip",
+        "audio-shared.zip",
+        "media-tocfl2.zip"
+      ]
+    },
+    {
+      "id": "tocfl2s",
+      "kind": "vocabulary",
+      "script": "traditional",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/tocfl2_star_202.jsonl",
+          "batch": "text-vi",
+          "rows": 202,
+          "bytes": 133960,
+          "sha256": "51a153cd09300b5cd9dd497aa3ed43f0c400fe9c696a495bbf5f9c9119ef8bff"
+        },
+        "en": {
+          "path": "raw/en/tocfl2_star_202_en.jsonl",
+          "batch": "text-en",
+          "rows": 202,
+          "bytes": 127889,
+          "sha256": "616763eee6bdfef982a129cc172739e2946fac8e2046b33ecb67880987ccb1ca"
+        }
+      },
+      "index": {
+        "path": "index/tocfl2s.jsonl",
+        "rows": 404,
+        "bytes": 143126,
+        "sha256": "5b34b2cdc5738b27ba1ebad8d5646db5e2fbec5a73abbe1d372d7a99101d8ec1"
+      },
+      "requires": [
+        "text.zip",
+        "audio-shared.zip",
+        "media-tocfl2s.zip"
+      ]
+    },
+    {
+      "id": "tocfl3",
+      "kind": "vocabulary",
+      "script": "traditional",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/tocfl3_223.jsonl",
+          "batch": "text-vi",
+          "rows": 223,
+          "bytes": 163785,
+          "sha256": "ef5fa3ff7dac83e9b0284ba1b24089901722d1aaec073a0cc4c932d0d299ff0f"
+        },
+        "en": {
+          "path": "raw/en/tocfl3_223_en.jsonl",
+          "batch": "text-en",
+          "rows": 223,
+          "bytes": 156756,
+          "sha256": "189ce98f5b688ad0cebae5a91bc612f679110251ae925fef19a41b034356634a"
+        }
+      },
+      "index": {
+        "path": "index/tocfl3.jsonl",
+        "rows": 446,
+        "bytes": 153443,
+        "sha256": "9276076525065d439173b2c9c54095ae935323a786a52e860b793cfc1178ea53"
+      },
+      "requires": [
+        "text.zip",
+        "audio-shared.zip",
+        "media-tocfl3.zip"
+      ]
+    },
+    {
+      "id": "tocfl3s",
+      "kind": "vocabulary",
+      "script": "traditional",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/tocfl3_star_232.jsonl",
+          "batch": "text-vi",
+          "rows": 232,
+          "bytes": 168726,
+          "sha256": "d5d27ce7c85d11d433a741ddb2c66561b46c229c9a4c4a7990aa7ddb350b507b"
+        },
+        "en": {
+          "path": "raw/en/tocfl3_star_232_en.jsonl",
+          "batch": "text-en",
+          "rows": 232,
+          "bytes": 159695,
+          "sha256": "336df2fd904276a22c268029319dc4cd2d5a9fae9b8b2b8587ae9eade34949ce"
+        }
+      },
+      "index": {
+        "path": "index/tocfl3s.jsonl",
+        "rows": 464,
+        "bytes": 165565,
+        "sha256": "2dfbc7b9098a5cf3b04607bbe77b330bb58ebeebcc039f54aa459d17754e5f01"
+      },
+      "requires": [
+        "text.zip",
+        "audio-shared.zip",
+        "media-tocfl3s.zip"
+      ]
+    },
+    {
+      "id": "tocfl4",
+      "kind": "vocabulary",
+      "script": "traditional",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/tocfl4_474.jsonl",
+          "batch": "text-vi",
+          "rows": 474,
+          "bytes": 328659,
+          "sha256": "fd81049265e80f6db564e67bd56612e5887d573e6474253b6db47bf4b87c12df"
+        },
+        "en": {
+          "path": "raw/en/tocfl4_474_en.jsonl",
+          "batch": "text-en",
+          "rows": 474,
+          "bytes": 306841,
+          "sha256": "adeeb983c91b04e17f28ea3c20fc3c775b3a4b2ec296e2273cb5e15ee259011b"
+        }
+      },
+      "index": {
+        "path": "index/tocfl4.jsonl",
+        "rows": 948,
+        "bytes": 336962,
+        "sha256": "092e7d354eabfb8e3e26519cb8b374886b9717825413fee2c1b1cb831850d414"
+      },
+      "requires": [
+        "text.zip",
+        "audio-shared.zip",
+        "media-tocfl4.zip"
+      ]
+    },
+    {
+      "id": "tocfl4s",
+      "kind": "vocabulary",
+      "script": "traditional",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/tocfl4_star_733.jsonl",
+          "batch": "text-vi",
+          "rows": 733,
+          "bytes": 519282,
+          "sha256": "fbd65819500424fd4463b285f063eb89ac06e7f3528ce203fb0d84d02b24de35"
+        },
+        "en": {
+          "path": "raw/en/tocfl4_star_733_en.jsonl",
+          "batch": "text-en",
+          "rows": 733,
+          "bytes": 484206,
+          "sha256": "750deeea5448ad6e6b462bb9351afa7dc695202e164b770008aa4aa0edd64180"
+        }
+      },
+      "index": {
+        "path": "index/tocfl4s.jsonl",
+        "rows": 1466,
+        "bytes": 538401,
+        "sha256": "d66c075a3391e82a62703e7974a4d238e0fcc1b0211f8c7fe78e833c860ade6f"
+      },
+      "requires": [
+        "text.zip",
+        "audio-shared.zip",
+        "media-tocfl4s.zip"
+      ]
+    },
+    {
+      "id": "tocfl5",
+      "kind": "vocabulary",
+      "script": "traditional",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/tocfl5_2616.jsonl",
+          "batch": "text-vi",
+          "rows": 2616,
+          "bytes": 1932343,
+          "sha256": "b73e845754cbb9897bfefde439eea07cb7ec275f399449d7f5840503d899e9d1"
+        },
+        "en": {
+          "path": "raw/en/tocfl5_2616_en.jsonl",
+          "batch": "text-en",
+          "rows": 2616,
+          "bytes": 1795886,
+          "sha256": "cf38aa89474919505d64474a13187496e345425fc955f457b06c279d3c1eab3c"
+        }
+      },
+      "index": {
+        "path": "index/tocfl5.jsonl",
+        "rows": 5232,
+        "bytes": 1884025,
+        "sha256": "1516c9436b3e40221392576785d8b3c33c407e59f388c13003693690356dec76"
+      },
+      "requires": [
+        "text.zip",
+        "audio-shared.zip",
+        "media-tocfl5.zip"
+      ]
+    },
+    {
+      "id": "tocfl6",
+      "kind": "vocabulary",
+      "script": "traditional",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/tocfl6_4132.jsonl",
+          "batch": "text-vi",
+          "rows": 4132,
+          "bytes": 3112686,
+          "sha256": "8249d3032cd8bd68b7ac3c43bdb443b629452bc60773ad6f613dbba0330b3db8"
+        },
+        "en": {
+          "path": "raw/en/tocfl6_4132_en.jsonl",
+          "batch": "text-en",
+          "rows": 4132,
+          "bytes": 2895671,
+          "sha256": "0982cf6ce04ea6e0bb017c9e88ab59ec50ef02cbecbfe0f39346e19d86b735e3"
+        }
+      },
+      "index": {
+        "path": "index/tocfl6.jsonl",
+        "rows": 8264,
+        "bytes": 3006584,
+        "sha256": "a048fbf992454e3fabf6fd7630b1e145e303d54fbb67f119a9e81b15b70f2f3a"
+      },
+      "requires": [
+        "text.zip",
+        "audio-shared.zip",
+        "media-tocfl6.zip"
+      ]
+    },
+    {
+      "id": "tocfl7",
+      "kind": "vocabulary",
+      "script": "traditional",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/tocfl7_1000.jsonl",
+          "batch": "text-vi",
+          "rows": 1000,
+          "bytes": 740213,
+          "sha256": "63fdf2d1604082fc2c201c0514fad32575d57da1460694bfb68a1816e2585296"
+        },
+        "en": {
+          "path": "raw/en/tocfl7_1000_en.jsonl",
+          "batch": "text-en",
+          "rows": 1000,
+          "bytes": 693442,
+          "sha256": "2709fa7bc140069617853209a0fd755153b8a40d6e02b37ceab318bd3ce59e27"
+        }
+      },
+      "index": {
+        "path": "index/tocfl7.jsonl",
+        "rows": 2000,
+        "bytes": 736549,
+        "sha256": "99fe269643b4ce4cb7e766c002ffa1965ca9cf023809e571298fb29a5e9e4d49"
+      },
+      "requires": [
+        "text.zip",
+        "audio-shared.zip",
+        "media-tocfl7.zip"
+      ]
+    },
+    {
+      "id": "idioms",
+      "kind": "idiom",
+      "script": "traditional",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/idioms_3008.jsonl",
+          "batch": "text-vi",
+          "rows": 3008,
+          "bytes": 3331518,
+          "sha256": "a520bb15b888c331526d3c2db1faac01520f6b47f308850844c8aeb9932f5dde"
+        },
+        "en": {
+          "path": "raw/en/idioms_3008_en.jsonl",
+          "batch": "text-en",
+          "rows": 3007,
+          "bytes": 3097388,
+          "sha256": "1c6a596ba7ea5c509a7c4a1688c6f5682bfbed28dd4fc5691ec720e4d54ad8e6"
+        }
+      },
+      "index": {
+        "path": "index/idioms.jsonl",
+        "rows": 6015,
+        "bytes": 2763695,
+        "sha256": "4bea34ca8b23f59c637631934e6e7643259f01fa71e1ff98f6ce0f52227b2bc6"
+      },
+      "requires": [
+        "text.zip",
+        "audio-shared.zip",
+        "media-idioms.zip"
+      ]
+    },
+    {
+      "id": "sentence-sc-hsk1",
+      "kind": "sentence",
+      "script": "simplified",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/sentence_sc_hsk1_290.jsonl",
+          "batch": "text-vi",
+          "rows": 289,
+          "bytes": 362822,
+          "sha256": "7e3b1ab70acdf4368959c2d346da4dee7db2c141c8164ddcbdc4458d760cce23"
+        },
+        "en": {
+          "path": "raw/en/sentence_sc_hsk1_290_en.jsonl",
+          "batch": "text-en",
+          "rows": 289,
+          "bytes": 318808,
+          "sha256": "491ad0470848c6758f57048580ee2c6c2632d598d9fafd72864d57f62fdcf7dd"
+        }
+      },
+      "index": {
+        "path": "index/sentence-sc-hsk1.jsonl",
+        "rows": 578,
+        "bytes": 255012,
+        "sha256": "dda53ce75b39c703e672e430b45bec7ee79bc97e729fc20340ed724f1a684534"
+      },
+      "requires": [
+        "text.zip",
+        "media-sentence-sc-hsk1.zip"
+      ]
+    },
+    {
+      "id": "sentence-sc-hsk2",
+      "kind": "sentence",
+      "script": "simplified",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/sentence_sc_hsk2_2622.jsonl",
+          "batch": "text-vi",
+          "rows": 2622,
+          "bytes": 3502437,
+          "sha256": "d1da338a46a7cf0b32e0bb30bcb3ba76c54f670b1fcb9a164cf10c97fa7406b3"
+        },
+        "en": {
+          "path": "raw/en/sentence_sc_hsk2_2622_en.jsonl",
+          "batch": "text-en",
+          "rows": 2621,
+          "bytes": 3072478,
+          "sha256": "2143134a37d3e823a324ab6b330d7f18955ddaf95feeb53e1b283f10f18e1bc7"
+        }
+      },
+      "index": {
+        "path": "index/sentence-sc-hsk2.jsonl",
+        "rows": 5243,
+        "bytes": 2356494,
+        "sha256": "7e2c53d6cdcfc965c441d0e7fdc3a1f971054dfbfea323a8d35f59b1374fd5e6"
+      },
+      "requires": [
+        "text.zip",
+        "media-sentence-sc-hsk2.zip"
+      ]
+    },
+    {
+      "id": "sentence-sc-hsk3",
+      "kind": "sentence",
+      "script": "simplified",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/sentence_sc_hsk3_4478.jsonl",
+          "batch": "text-vi",
+          "rows": 4478,
+          "bytes": 6401908,
+          "sha256": "b2efcef7dd12314cbee53752da5a252588890d68b96aeb0270bf23cd9b1df0b9"
+        },
+        "en": {
+          "path": "raw/en/sentence_sc_hsk3_4478_en.jsonl",
+          "batch": "text-en",
+          "rows": 4478,
+          "bytes": 5604779,
+          "sha256": "a82a961d37dea0e2b2fad707dc6e0d7c8988b13b79c55273ccb27ffeb6813b3e"
+        }
+      },
+      "index": {
+        "path": "index/sentence-sc-hsk3.jsonl",
+        "rows": 8956,
+        "bytes": 4207199,
+        "sha256": "3c38fce56a78b1f1d257badfde07564e5683d6cb75dab6d4576b54db2ae9d2fe"
+      },
+      "requires": [
+        "text.zip",
+        "media-sentence-sc-hsk3.zip"
+      ]
+    },
+    {
+      "id": "sentence-sc-hsk4",
+      "kind": "sentence",
+      "script": "simplified",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/sentence_sc_hsk4_6952.jsonl",
+          "batch": "text-vi",
+          "rows": 6952,
+          "bytes": 10663961,
+          "sha256": "ae79dbe1f1c3a4bf4274619471009c9a7b7aa90c49ebb024d77502989563358f"
+        },
+        "en": {
+          "path": "raw/en/sentence_sc_hsk4_6952_en.jsonl",
+          "batch": "text-en",
+          "rows": 6951,
+          "bytes": 9289433,
+          "sha256": "d55d4ee4001b3f3add8252b7c93c9293865cfdf44f95399b12f849faf82c8c47"
+        }
+      },
+      "index": {
+        "path": "index/sentence-sc-hsk4.jsonl",
+        "rows": 13903,
+        "bytes": 6801930,
+        "sha256": "8e5676e70072d61168e6c6c545af9e0c40204c47a29e2ca1be41b0aa98a4996d"
+      },
+      "requires": [
+        "text.zip",
+        "media-sentence-sc-hsk4.zip"
+      ]
+    },
+    {
+      "id": "sentence-sc-hsk5",
+      "kind": "sentence",
+      "script": "simplified",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/sentence_sc_hsk5_3425.jsonl",
+          "batch": "text-vi",
+          "rows": 3425,
+          "bytes": 5585696,
+          "sha256": "2f1e135fc9e210cc345dacff8628e42041cb03c8366a20cad67a749397e82269"
+        },
+        "en": {
+          "path": "raw/en/sentence_sc_hsk5_3425_en.jsonl",
+          "batch": "text-en",
+          "rows": 3424,
+          "bytes": 4849063,
+          "sha256": "18eb2e24aa6a2bc70df678e4181feb951c8d35424a7b844a1fa8a2b90bc9b264"
+        }
+      },
+      "index": {
+        "path": "index/sentence-sc-hsk5.jsonl",
+        "rows": 6849,
+        "bytes": 3514346,
+        "sha256": "0a6c4a6138b5a6ccdfd8708f9ed98b71f44dc3eb9b716cec6b1c62c94502e62a"
+      },
+      "requires": [
+        "text.zip",
+        "media-sentence-sc-hsk5.zip"
+      ]
+    },
+    {
+      "id": "sentence-sc-hsk6",
+      "kind": "sentence",
+      "script": "simplified",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/sentence_sc_hsk6_174.jsonl",
+          "batch": "text-vi",
+          "rows": 174,
+          "bytes": 302025,
+          "sha256": "0ac25ba17dcca5ae64cdc10a45b3794f8314e2703aa158cb521dfefe813d275d"
+        },
+        "en": {
+          "path": "raw/en/sentence_sc_hsk6_174_en.jsonl",
+          "batch": "text-en",
+          "rows": 174,
+          "bytes": 264075,
+          "sha256": "6288ae9da7b44699a6125464e39fbe194d4a54d56924fe1f5920d27cf9292ce6"
+        }
+      },
+      "index": {
+        "path": "index/sentence-sc-hsk6.jsonl",
+        "rows": 348,
+        "bytes": 188867,
+        "sha256": "f6fb51a21c9042a3a7cfcbb8d06601dddd9db06d7beba661163bd6b8270bde7e"
+      },
+      "requires": [
+        "text.zip",
+        "media-sentence-sc-hsk6.zip"
+      ]
+    },
+    {
+      "id": "sentence-tc-tocfl1",
+      "kind": "sentence",
+      "script": "traditional",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/sentence_tc_tocfl1_132.jsonl",
+          "batch": "text-vi",
+          "rows": 132,
+          "bytes": 163996,
+          "sha256": "a81249856d2114e3fa1de5c428b75a6f7e3e1edfcdbe2a2ed497ef71b36792bd"
+        },
+        "en": {
+          "path": "raw/en/sentence_tc_tocfl1_132_en.jsonl",
+          "batch": "text-en",
+          "rows": 132,
+          "bytes": 144992,
+          "sha256": "185b1d82d294952964daa67599585fe788afd94f97fc0373f4b7715539a5bb5e"
+        }
+      },
+      "index": {
+        "path": "index/sentence-tc-tocfl1.jsonl",
+        "rows": 264,
+        "bytes": 118006,
+        "sha256": "c239d505b63d04e55b980326a749de06ef5acdd97ebf42fec3ea3d006f378ead"
+      },
+      "requires": [
+        "text.zip",
+        "media-sentence-tc-tocfl1.zip"
+      ]
+    },
+    {
+      "id": "sentence-tc-tocfl2",
+      "kind": "sentence",
+      "script": "traditional",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/sentence_tc_tocfl2_2617.jsonl",
+          "batch": "text-vi",
+          "rows": 2617,
+          "bytes": 3496886,
+          "sha256": "287b14797b7df79e4ed372746acc8cd34f53d53c6d93f4953ab79d28fe53c2c0"
+        },
+        "en": {
+          "path": "raw/en/sentence_tc_tocfl2_2617_en.jsonl",
+          "batch": "text-en",
+          "rows": 2617,
+          "bytes": 3078153,
+          "sha256": "7da89238333de08d65b5c1f0706d26041ab41c6ca99d20239c70886296b0aace"
+        }
+      },
+      "index": {
+        "path": "index/sentence-tc-tocfl2.jsonl",
+        "rows": 5234,
+        "bytes": 2429995,
+        "sha256": "39afa93e601104b289fcf59b6385e2194f99f7ec6bb2f424c271f37389b66286"
+      },
+      "requires": [
+        "text.zip",
+        "media-sentence-tc-tocfl2.zip"
+      ]
+    },
+    {
+      "id": "sentence-tc-tocfl3",
+      "kind": "sentence",
+      "script": "traditional",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/sentence_tc_tocfl3_4875.jsonl",
+          "batch": "text-vi",
+          "rows": 4875,
+          "bytes": 7037275,
+          "sha256": "94f23d3b6cd5b47e03e09afa994db7136d20076bc328590aa6059e08f114d976"
+        },
+        "en": {
+          "path": "raw/en/sentence_tc_tocfl3_4875_en.jsonl",
+          "batch": "text-en",
+          "rows": 4875,
+          "bytes": 6143977,
+          "sha256": "397815fea3bcd57c06c78cef90f8310801b754fbbcb53358062cdf0421445816"
+        }
+      },
+      "index": {
+        "path": "index/sentence-tc-tocfl3.jsonl",
+        "rows": 9750,
+        "bytes": 4664654,
+        "sha256": "fbdaba8b8a0f423d86f774192e29f98488b55f7d5b1b9d7d1fda8fdaeb4f2fc6"
+      },
+      "requires": [
+        "text.zip",
+        "media-sentence-tc-tocfl3.zip"
+      ]
+    },
+    {
+      "id": "sentence-tc-tocfl4",
+      "kind": "sentence",
+      "script": "traditional",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/sentence_tc_tocfl4_3724.jsonl",
+          "batch": "text-vi",
+          "rows": 3724,
+          "bytes": 5771401,
+          "sha256": "2a8bd137c88e1683958b6a45b88c8c294fe1bcad3b3425f1a3a2f12790b57b01"
+        },
+        "en": {
+          "path": "raw/en/sentence_tc_tocfl4_3724_en.jsonl",
+          "batch": "text-en",
+          "rows": 3724,
+          "bytes": 5029109,
+          "sha256": "176772854789abbd50dd8f0a050f07324aca0a47bebc423b42c49dddc6ee2fab"
+        }
+      },
+      "index": {
+        "path": "index/sentence-tc-tocfl4.jsonl",
+        "rows": 7448,
+        "bytes": 3710301,
+        "sha256": "56316805714291e76ed45daa8038483f5dd613836d5ccfb39b91d7b025706195"
+      },
+      "requires": [
+        "text.zip",
+        "media-sentence-tc-tocfl4.zip"
+      ]
+    },
+    {
+      "id": "sentence-tc-tocfl5",
+      "kind": "sentence",
+      "script": "traditional",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/sentence_tc_tocfl5_1925.jsonl",
+          "batch": "text-vi",
+          "rows": 1925,
+          "bytes": 3180105,
+          "sha256": "818097a23c49dc4fd6321c626aa37ae472f0fccf8a31703035d94d56fdc3fb36"
+        },
+        "en": {
+          "path": "raw/en/sentence_tc_tocfl5_1925_en.jsonl",
+          "batch": "text-en",
+          "rows": 1925,
+          "bytes": 2762083,
+          "sha256": "d5d4940daf902fe717ba5ecca42abf62524ab9cb00b30e65e3181f4f41526bb6"
+        }
+      },
+      "index": {
+        "path": "index/sentence-tc-tocfl5.jsonl",
+        "rows": 3850,
+        "bytes": 2008255,
+        "sha256": "0c453ce36cc261aa0f252de16e9f53189581f49d9e410ba5c284d0dabf2c51ee"
+      },
+      "requires": [
+        "text.zip",
+        "media-sentence-tc-tocfl5.zip"
+      ]
+    },
+    {
+      "id": "sentence-tc-tocfl6",
+      "kind": "sentence",
+      "script": "traditional",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/sentence_tc_tocfl6_288.jsonl",
+          "batch": "text-vi",
+          "rows": 288,
+          "bytes": 507366,
+          "sha256": "443e1f6117418c9ae0ea414609fcd04fdb4ab595c1167f29ebe5fb81d5c15edc"
+        },
+        "en": {
+          "path": "raw/en/sentence_tc_tocfl6_288_en.jsonl",
+          "batch": "text-en",
+          "rows": 288,
+          "bytes": 443427,
+          "sha256": "57abe4aeaaf3fe83ed181bc461531ca828c0785d89071a2c64a302c6f1799032"
+        }
+      },
+      "index": {
+        "path": "index/sentence-tc-tocfl6.jsonl",
+        "rows": 576,
+        "bytes": 318164,
+        "sha256": "74d483938bdaf17d952baf75a818c4e43f58dd60901ce3eb14daa1a7f4edd975"
+      },
+      "requires": [
+        "text.zip",
+        "media-sentence-tc-tocfl6.zip"
+      ]
+    },
+    {
+      "id": "sentence-tc-tocfl7",
+      "kind": "sentence",
+      "script": "traditional",
+      "raw": {
+        "vi": {
+          "path": "raw/vi/sentence_tc_tocfl7_5.jsonl",
+          "batch": "text-vi",
+          "rows": 5,
+          "bytes": 10013,
+          "sha256": "b3aaf2afc4146c0800f0265e8a8697f6ea24159e61a3e593e070e118fe13fb47"
+        },
+        "en": {
+          "path": "raw/en/sentence_tc_tocfl7_5_en.jsonl",
+          "batch": "text-en",
+          "rows": 5,
+          "bytes": 8818,
+          "sha256": "5108a73da2ef5f51c25fc21c58dfdc9ca3062b6aa3787031364315981ac37253"
+        }
+      },
+      "index": {
+        "path": "index/sentence-tc-tocfl7.jsonl",
+        "rows": 10,
+        "bytes": 5623,
+        "sha256": "96363a51735eebe9cea803406d74fba2e39bd5b8d9342144bc8395d056e62f9c"
+      },
+      "requires": [
+        "text.zip",
+        "media-sentence-tc-tocfl7.zip"
+      ]
+    }
+  ],
+  "text_archive": {
+    "path": "text.zip",
+    "bytes": 53255425,
+    "sha256": "147f1b7af78ae183b1918ef81d956abb1ab30454f4a47af043fa77914b86f265"
+  }
+}
