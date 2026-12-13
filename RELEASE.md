@@ -31,9 +31,9 @@ To rebuild from downloaded files, verify and extract all ZIPs into one folder. P
 
 ## GitHub riêng tư / Private GitHub only
 
-Chỉ chủ tài khoản đã được xác nhận mới thực hiện. Đây là ví dụ PowerShell cho GitHub CLI đã đăng nhập. Không tự đổi tài khoản hay thêm quyền. Chỉ khi tạo kho mới và đã xác nhận tên chưa dùng, chạy `gh repo create OWNER/matrixhanzi-data --private` một lần. Nếu kho đã có, bỏ qua lệnh tạo. Không đổi quyền hiển thị của một kho hiện có. Kiểm tra đúng chủ sở hữu, trạng thái PRIVATE, không có cộng tác viên và chưa có bản cùng tên. Không tạo bản công khai.
+Chỉ thực hiện bằng tài khoản GitHub của dự án đã được xác nhận. Đây là ví dụ PowerShell cho GitHub CLI đã đăng nhập. Không tự đổi tài khoản hay thêm quyền. Chỉ khi tạo kho mới và đã xác nhận tên chưa dùng, chạy `gh repo create OWNER/matrixhanzi-data --private` một lần. Nếu kho đã có, bỏ qua lệnh tạo. Không đổi quyền hiển thị của một kho hiện có. Kiểm tra đúng tài khoản sở hữu, trạng thái PRIVATE, không có cộng tác viên và chưa có bản cùng tên. Không tạo bản công khai.
 
-Only the verified account owner should run the example below. It assumes an existing GitHub CLI login. Do not switch accounts or grant permissions. For a new, unused name only, run `gh repo create OWNER/matrixhanzi-data --private` once. Skip creation for an existing repository. Do not change its visibility. Check the owner, PRIVATE visibility, no collaborators and an unused release name. Keep the release in draft.
+Only run the example below from the verified project GitHub account. It assumes an existing GitHub CLI login. Do not switch accounts or grant permissions. For a new, unused name only, run `gh repo create OWNER/matrixhanzi-data --private` once. Skip creation for an existing repository. Do not change its visibility. Check the repository owner, PRIVATE visibility, no collaborators and an unused release name. Keep the release in draft.
 
 ```powershell
 $ErrorActionPreference = 'Stop'

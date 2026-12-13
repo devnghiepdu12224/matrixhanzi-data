@@ -6,7 +6,7 @@ Kho riêng tư này lưu 31 bộ học tiếng Trung có giải nghĩa tiếng V
 
 ## Tải và đọc bản v2026.12.13
 
-Các tệp nằm trong thư mục `dist/v2026.12.13/` trên máy đóng gói. Trên GitHub, chủ kho có thể lấy các tệp đính kèm của bản nháp trong Releases. Bản nháp không hiện với mọi người có quyền đọc. Nút tải mã nguồn Git không bao gồm media.
+Các tệp nằm trong thư mục `dist/v2026.12.13/` trên máy đóng gói. Trên GitHub, dự án có thể lấy các tệp đính kèm của bản nháp trong Releases. Bản nháp không hiện với mọi người có quyền đọc. Nút tải mã nguồn Git không bao gồm media.
 
 1. Để đọc văn bản, tải `text.zip`, `manifest.json` và `SHA256SUMS` vào cùng thư mục `v2026.12.13`. Kiểm tra SHA-256 theo bản đã lưu trong Git ở `releases/v2026.12.13/SHA256SUMS`. Trên PowerShell, dùng `Get-FileHash .\text.zip -Algorithm SHA256`.
 2. Để học một bộ có ảnh và âm, xem `sets[].requires` trong `manifest.json`. Ví dụ, với HSK 1 hãy tải thêm `media-hsk1.zip` và `audio-shared.zip`. Nếu muốn đủ mọi bộ, tải cả 33 ZIP. Chỉ lấy các tệp cùng phiên bản.

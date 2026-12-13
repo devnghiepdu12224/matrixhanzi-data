@@ -2,11 +2,11 @@
 
 [Tiếng Việt](README.md) | [License](LICENSE.md) | [Credit](CREDIT.md) | [Corrections](CONTRIBUTING.md)
 
-This private archive holds 31 Chinese study sets with Vietnamese and English explanations. The sets are study materials, not official exam lists or test papers. You can use text alone or add WebP illustrations and MP3 audio.
+This private archive holds 31 Chinese study sets with Vietnamese and English explanations. These are project study materials, not official HSK or TOCFL exam lists or test papers. You can use text alone or add WebP illustrations and MP3 audio.
 
 ## Read v2026.12.13
 
-On the build machine, open `dist/v2026.12.13/`. On GitHub, the owner can access draft release assets under Releases. Drafts are not visible to everyone with read access. The Git source download does not contain media.
+On the build machine, open `dist/v2026.12.13/`. On GitHub, the project can access draft release assets under Releases. Drafts are not visible to everyone with read access. The Git source download does not contain media.
 
 1. Download `text.zip`, `manifest.json` and `SHA256SUMS` into a folder named `v2026.12.13`. Compare each SHA-256 with `releases/v2026.12.13/SHA256SUMS` in a trusted copy of the repository. In PowerShell, run `Get-FileHash .\text.zip -Algorithm SHA256`.
 2. To add media, download the other ZIPs in `sets[].requires` from `manifest.json`. For HSK 1, add `media-hsk1.zip` and `audio-shared.zip`. For every set, download all 33 ZIPs. Do not mix versions.
@@ -59,4 +59,4 @@ All entries link to a default `audio` file. There are 47,064 distinct default pa
 
 ## Updates
 
-Each release is a complete snapshot. Import a new version into a new directory and database. Compare set, language, source ID, text and pinyin before migrating user annotations. Review repeated and reordered entries manually. Keep the old snapshot for rollback. See `RELEASE.md` in the Git repository.
+Each release is a complete snapshot. Import a new version into a new directory and database. Compare set, language, source ID, text and pinyin before migrating user annotations. Review repeated and reordered entries manually. Keep the old snapshot for rollback. See `RELEASE.md` in the Git repository to build a new release.
