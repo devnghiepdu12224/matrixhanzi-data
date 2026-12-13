@@ -1,0 +1,16 @@
+*
+!/.gitignore
+!/.gitattributes
+!/*.md
+!/sources.tsv
+!/tools/
+!/tools/*.py
+!/raw/
+!/raw/vi/
+!/raw/en/
+!/raw/vi/*.jsonl
+!/raw/en/*.jsonl
+!/releases/
+!/releases/v*/
+!/releases/v*/manifest.json
+!/releases/v*/SHA256SUMS
